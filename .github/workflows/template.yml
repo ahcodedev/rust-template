@@ -33,7 +33,7 @@ jobs:
         run: rustup toolchain install
 
       - name: Install just
-        uses: taiki-e/install-action@25f51f6b1bf4e18876107cece836f4f77ac17c8c # v2.90.7
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: just,zizmor,uv,cargo-deny,cargo-nextest,cargo-shear,cargo-llvm-cov,typos,tombi
 
@@ -68,7 +68,7 @@ jobs:
 
       # Also runs zizmor's online audits (e.g. known-vulnerable actions), which `just lint` skips
       - name: Audit workflows
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
 
   gitleaks:
     runs-on: ubuntu-latest
